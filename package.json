@@ -1,0 +1,17 @@
+{
+  "name": "whattrack-badge",
+  "version": "0.1.0",
+  "description": "The live UK price of a Pokémon card on your page: one tag, no key",
+  "type": "module",
+  "exports": { ".": { "types": "./index.d.ts", "default": "./index.js" } },
+  "types": "./index.d.ts",
+  "files": ["index.js", "index.d.ts"],
+  "sideEffects": true,
+  "engines": { "node": ">=18" },
+  "scripts": { "test": "node --test test/*.test.js" },
+  "keywords": ["pokemon", "tcg", "card-prices", "badge", "widget", "web-component", "gbp", "uk"],
+  "author": "HiveCore Ltd <support@whattrack.io>",
+  "license": "MIT",
+  "homepage": "https://whattrack.io/badge/",
+  "repository": { "type": "git", "url": "git+https://github.com/whattrack/price-badge.git" }
+}

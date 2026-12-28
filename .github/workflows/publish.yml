@@ -1,0 +1,36 @@
+# Runs when a release is published on GitHub: tests, then npm by trusted publishing. No key is stored anywhere.
+name: publish
+on:
+  release:
+    types: [published]
+permissions:
+  contents: read
+jobs:
+  test:
+    uses: ./.github/workflows/test.yml
+
+  npm:
+    needs: test
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      id-token: write
+    steps:
+      - uses: actions/checkout@v7
+      - name: The release tag must be the version in the code
+        env:
+          TAG: ${{ github.event.release.tag_name }}
+        run: test "$TAG" = "v$(node -p "require('./package.json').version")"
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24 # trusted publishing needs npm 11.5.1 or newer
+          registry-url: https://registry.npmjs.org
+          package-manager-cache: false
+      - name: Publish, unless this version is there already
+        run: |
+          VERSION=$(node -p "require('./package.json').version")
+          if [ "$(npm view "whattrack-badge@$VERSION" version 2>/dev/null)" = "$VERSION" ]; then
+            echo "whattrack-badge $VERSION is on npm already"
+          else
+            npm publish --access public
+          fi
