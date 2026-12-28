@@ -28,11 +28,13 @@ Find your card on [whattrack.io](https://whattrack.io), press **Put this price o
 npm install whattrack-badge
 ```
 
-**As a tag**, in any page or framework
+**As a tag**, in any project with a bundler (Vite, Next and so on). For a plain page, paste the one line above.
+
+```js
+import "whattrack-badge"; // once, in your browser code
+```
 
 ```html
-<script type="module">import "whattrack-badge";</script>
-
 <whattrack-price card="0255cf83-94c8-4c67-b06f-71b852209fdf" name="Gholdengo 142"></whattrack-price>
 ```
 
