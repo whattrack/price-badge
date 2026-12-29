@@ -1,5 +1,7 @@
 # The live UK price of a Pokémon card, on your page
 
+**We're on Product Hunt today.** [Come and say what you think.](https://www.producthunt.com/posts/whattrack)
+
 [![Gholdengo 142: UK price on WhatTrack](https://whattrack.io/card/badge/0255cf83-94c8-4c67-b06f-71b852209fdf.svg)](https://whattrack.io/card/0255cf83-94c8-4c67-b06f-71b852209fdf)
 
 **Show your visitors what a card sells for in the UK, right beside your own words.** Paste one line. The price keeps itself up to date.
