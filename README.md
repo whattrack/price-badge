@@ -70,7 +70,7 @@ badge("0255cf83-94c8-4c67-b06f-71b852209fdf", { name: "Gholdengo 142" }); // HTM
 
 ## What it shows
 
-The same price as the card's own page: from real UK sales, in pounds, with their number, or marked as our estimate. The day of the price stands beside it, and a click opens the card's page.
+The same price as the card's own page: from real UK sales, with their number, or marked as our estimate. The day of the price stands beside it, and a click opens the card's page.
 
 One badge shows one card. Need prices in your own design, or for a whole collection? That is the [price API](https://whattrack.io/api/), with a free plan.
 
